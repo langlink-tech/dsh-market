@@ -38,6 +38,16 @@
       },
       "versions": [
         {
+          "version": "0.9.0",
+          "publishTimestamp": 1796090543,
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.3.0"
+          },
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
           "version": "0.8.2",
           "publishTimestamp": 1795184294,
           "engines": {
@@ -70,6 +80,45 @@
         {
           "version": "0.1.0",
           "publishTimestamp": 1792640520,
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.3.0"
+          },
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@langlink/dsh-memoq",
+      "title": {
+        "en": "LangLink memoQ Desktop Connector",
+        "zh": "LangLink memoQ 桌面连接器"
+      },
+      "description": {
+        "en": "LangLink memoQ Desktop connector for DeepSeek Harness (dsh): Preview bidirectional bridge, staging pool, confirmed feedback, and DSH live LLM+TM/TB MT fallback.",
+        "zh": "为 dsh 提供 memoQ 桌面双向预览桥接、暂存池、人工确认回流，以及结合 TM/术语库的 DSH 实时 LLM 机翻回退。"
+      },
+      "author": "LangLink",
+      "homepage": "https://github.com/langlink-tech/langlink-harness-toolsets",
+      "repository": {
+        "url": "https://github.com/langlink-tech/langlink-harness-toolsets",
+        "directory": "packages/dsh-memoq"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "memoq",
+          "localization",
+          "mt",
+          "preview",
+          "connector"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1796090678,
           "engines": {
             "dsh": ">=0.2.1-rc.2 <0.3.0"
           },
