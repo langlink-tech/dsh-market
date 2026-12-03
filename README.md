@@ -15,6 +15,9 @@ https://langlink-tech.github.io/dsh-market/index.json
 - `@langlink/dsh-l10n` — LangLink localization tools: XLIFF/SDLXLIFF, TM/term matching, deterministic QA, translate/polish, DOCX/XLSX/PPTX extraction/backfill.
   - npm: https://www.npmjs.com/package/@langlink/dsh-l10n
   - source: https://github.com/langlink-tech/langlink-harness-toolsets
+- `@langlink/dsh-memoq` — LangLink memoQ Desktop connector: Preview bidirectional bridge, staging pool, confirmed feedback, and DSH live LLM+TM/TB MT fallback.
+  - npm: https://www.npmjs.com/package/@langlink/dsh-memoq
+  - source: https://github.com/langlink-tech/langlink-harness-toolsets
 
 ## Format
 
