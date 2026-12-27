@@ -31,3 +31,6 @@ jobs:
         run: |
           python -m json.tool index.json >/dev/null
           python -m pytest -q
+      - name: Compare the curated releases with npm
+        if: github.event_name == 'workflow_dispatch'
+        run: python scripts/check_market.py --registry
