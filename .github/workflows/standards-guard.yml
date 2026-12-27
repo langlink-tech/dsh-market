@@ -18,8 +18,7 @@ concurrency:
 
 jobs:
   pr-guards:
-    if: ${{ github.event_name == 'pull_request' || github.event_name == 'merge_group' }}
-    uses: langlink-tech/.github/.github/workflows/reusable-pr-guards-bundle.yml@6143ec26b798172f7fc9b76c7f0953b1071e8eb5 # pr-guards-bundle-v1
+    uses: langlink-tech/.github/.github/workflows/reusable-pr-guards-bundle.yml@6143ec26b798172f7fc9b76c7f0953b1071e8eb5 # v1.0.0
     with:
       enforce_pr_title: ${{ vars.ENFORCE_CONVENTIONAL_PR_TITLE == 'true' }}
       check_contract_docs: true
@@ -33,29 +32,3 @@ jobs:
       allow_template_override: false
       secret_scan_blocking: true
       secret_scan_mode: pr-diff
-
-  standards-guard:
-    uses: langlink-tech/.github/.github/workflows/reusable-standards-guard.yml@e160e2a8572f2eba1eeb69555ef4dc2bd6a4963a # v2.0.0
-    with:
-      enforce_pr_title: ${{ vars.ENFORCE_CONVENTIONAL_PR_TITLE == 'true' }}
-      check_contract_docs: true
-      allow_monorepo_tags: true
-      check_workflow_bot_safety: true
-      check_workflow_cost_hygiene: true
-
-  repo-conformance:
-    if: ${{ github.event_name == 'pull_request' }}
-    uses: langlink-tech/.github/.github/workflows/reusable-repo-conformance.yml@e160e2a8572f2eba1eeb69555ef4dc2bd6a4963a # v1.0.0
-    with:
-      max_agents_lines: 100
-      require_mise: true
-      require_fullstack_json: true
-      require_env_example: false
-      allow_template_override: false
-
-  secret-scan:
-    if: ${{ github.event_name == 'pull_request' }}
-    uses: langlink-tech/.github/.github/workflows/reusable-secret-scan.yml@e160e2a8572f2eba1eeb69555ef4dc2bd6a4963a # v1.0.0
-    with:
-      blocking: true
-      scan-mode: pr-diff
