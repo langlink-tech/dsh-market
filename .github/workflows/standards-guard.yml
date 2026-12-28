@@ -18,7 +18,7 @@ concurrency:
 
 jobs:
   pr-guards:
-    uses: langlink-tech/.github/.github/workflows/reusable-pr-guards-bundle.yml@6143ec26b798172f7fc9b76c7f0953b1071e8eb5 # v1.0.0
+    uses: langlink-tech/.github/.github/workflows/reusable-pr-guards-bundle.yml@33ae02b3c0b813911a07ebdb745298c7fcef6167 # v1.0.1
     with:
       enforce_pr_title: ${{ vars.ENFORCE_CONVENTIONAL_PR_TITLE == 'true' }}
       check_contract_docs: true
